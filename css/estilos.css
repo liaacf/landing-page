@@ -1,0 +1,140 @@
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #fdfdfd;
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #ffffff;
+    padding: 20px 0;
+    border-bottom: 5px solid #ff477e;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    color: #4b0082; 
+    text-transform: uppercase;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 15px 0 0 0;
+}
+
+nav li {
+    display: inline-block;
+    margin: 0 10px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #4b0082;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ff477e;
+}
+
+.banner {
+    background-color: #1a1a1a;
+    color: white;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.banner img {
+    max-width: 100%;
+    border: 2px solid #ff477e;
+    border-radius: 10px;
+}
+
+.fecha {
+    font-size: 22px;
+    color: #ffd700; 
+    font-weight: bold;
+}
+
+.boton {
+    background-color: #ff477e;
+    color: white;
+    padding: 15px 35px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 30px;
+    display: inline-block;
+    margin-top: 15px;
+}
+
+.seccion {
+    padding: 50px 20px;
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.gris {
+    background-color: #f4f4f4;
+    max-width: 100%;
+}
+
+h2 {
+    color: #4b0082;
+    border-bottom: 2px solid #ff477e;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+.caja-actividad {
+    display: inline-block;
+    width: 300px;
+    margin: 15px;
+    padding: 20px;
+    border-radius: 10px;
+    vertical-align: top;
+    text-align: left;
+    color: white;
+}
+
+.verde { background-color: #2e8b57; }
+.amarillo { background-color: #d4ac0d; }
+
+.caja-actividad h3 { margin-top: 0; }
+
+.tabla-horarios {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background: white;
+}
+
+.tabla-horarios th {
+    background-color: #4b0082;
+    color: white;
+    padding: 10px;
+}
+
+.tabla-horarios td {
+    border: 1px solid #ddd;
+    padding: 10px;
+}
+
+footer {
+    background-color: #1a1a1a;
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.redes a {
+    color: #ff477e;
+    text-decoration: none;
+    margin: 0 10px;
+    font-weight: bold;
+}
